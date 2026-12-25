@@ -16,3 +16,5 @@ generates:
       withMutationOptionsType: false
       addDocBlocks: false
       strictScalars: true
+      apolloReactCommonImportFrom: "@apollo/client/react"
+      apolloReactHooksImportFrom: "@apollo/client/react"

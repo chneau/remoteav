@@ -1,16 +1,16 @@
 module github.com/chneau/remoteav
 
-go 1.24
+go 1.26.0
 
 require (
-	github.com/blackjack/webcam v0.0.0-20220329180758-ba064708e165
-	github.com/go-chi/chi/v5 v5.4.0
-	github.com/gordonklaus/portaudio v0.0.0-20220320131553-cc649ad523c1
-	github.com/graph-gophers/graphql-go v1.4.0
-	github.com/samber/lo v1.25.0
+	github.com/blackjack/webcam v0.6.2
+	github.com/go-chi/chi/v5 v5.5.0
+	github.com/gordonklaus/portaudio v0.0.0-20261121085658-afc58c9e4446
+	github.com/graph-gophers/graphql-go v1.11.2
+	github.com/samber/lo v1.53.0
 )
 
 require (
-	golang.org/x/exp v0.0.0-20220713135740-79cabaa25d75 // indirect
-	golang.org/x/sys v0.0.0-20220715151400-c0bba94af5f8 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
